@@ -1,0 +1,10 @@
+.footer {
+  display: flex;
+  justify-content: space-between;
+  padding: 2rem 5%;
+  color: #a0a0a0;
+  font-size: 0.9rem;
+  background-color: rgba(26, 11, 46, 0.659);
+  border-top: 2px solid rgba(87, 19, 151, 0.7);
+  box-shadow: 2px 5px 20px rgba(117, 2, 204, 0.476);
+}

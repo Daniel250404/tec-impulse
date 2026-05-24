@@ -1,0 +1,95 @@
+.profile-card {
+  background-color: #2a0a4e;
+  border-radius: 25px;
+  overflow: visible; 
+  width: 100%;
+  max-width: 98%;
+  color: white;
+  position: relative;
+  padding-bottom: 20px;
+  /* Efecto de profundidad */
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease;
+}
+
+.card-banner {
+  height: 18vh;
+  background:url(../assets/ee714e18-eeb3-454d-a7fd-e6d676771c7c.png);
+  background-size: cover;
+  background-position: 0px -80px;
+  border-radius: 25px 25px 0 0;
+}
+
+.card-content {
+  padding: 0 30px;
+  position: relative;
+}
+
+.card-logo {
+    background-color: #000000a9;
+    background-image: url('../assets/logo.png'); 
+    background-size: cover;
+    background-position: center; 
+    background-repeat: no-repeat;
+    
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    border: 2px solid #1a1538; 
+    position: absolute;
+    top: 20%; 
+    left: 5%;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+}
+
+.card-text {
+  margin-top: 10px;
+}
+
+.card-text h3 {
+  text-align: center;
+  margin: 0 0 10px 0;
+  font-size: 1.4rem;
+}
+
+.card-text p {
+    color: #ccc;
+    font-size: 18px; 
+    font-weight: bold;
+    line-height: 1.5;
+}
+
+.card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 25px;
+  padding-top: 15px;
+  border-top: 2px solid rgba(255, 255, 255, 0.101);
+}
+
+.footer-left {
+  display: flex;
+  gap: 15px;
+  font-size: 1rem;
+  color: #aaa;
+}
+
+.btn-profile {
+    background: linear-gradient(90deg, #6e2ba9, #5a189a);
+    border: none;
+    padding: 10px 20px;
+    border-radius: 12px;
+    color: white;
+    font-size: 15px; 
+    font-weight: semi-bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+
+.btn-profile:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px rgba(123, 44, 191, 0.5);
+  filter: brightness(1);
+}

@@ -1,0 +1,68 @@
+/* 1. Importación de tipografía (Google Fonts) */
+@import url('https://fonts.googleapis.com/css2?family=Days+One&family=Inter:wght@400;600&display=swap');
+
+/* 2. Reset básico para eliminar márgenes del navegador */
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* 3. Variables globales de Tec-Impulse */
+:root {
+  --color-bg-deep: #0f0a1f;      /* Fondo principal oscuro */
+  --color-card-bg: #1e1338;      /* Fondo para tarjetas/secciones */
+  --color-primary: #8a2be2;      /* Violeta vibrante principal */
+  --color-accent: #00f2ff;       /* Cian neón para detalles/botones */
+  --color-text: #ffffff;         /* Blanco para legibilidad */
+  --color-text-muted: #a0a0a0;   /* Gris para textos secundarios */
+  
+  --font-heading: 'Days One', sans-serif;
+  --font-body: 'Inter', sans-serif;
+}
+
+/* 4. Estilos base del documento */
+html, body {
+  width: 100%;
+  height: 100%;
+  background-color: var(--color-bg-deep);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+/* 5. Estilos globales para elementos comunes */
+button {
+  font-family: var(--font-heading);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+h1, h2, h3 {
+  font-family: var(--font-heading);
+}
+
+/* Clase de utilidad para contenedores centrados */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Fondo de paginas */
+body{
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(rgba(26,11,46,0.85), rgba(26,11,46,0.85)),
+              url('./assets/fondo.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}

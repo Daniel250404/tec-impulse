@@ -1,0 +1,408 @@
+/* ===========================
+   LANDING PAGE - TEC IMPULSE
+   =========================== */
+
+.landing-page {
+  min-height: 100vh;
+  background: linear-gradient(rgba(16, 2, 38, 0.373));
+  color: #ffffff;
+  overflow-x: hidden;
+  position: relative;
+}
+
+.landing-page::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+
+/* ===========================
+   GRID PRINCIPAL
+   =========================== */
+
+.landing-grid {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: 1.25fr 0.85fr;
+  gap: 60px;
+  padding: 5% 7%;
+  margin: 0 auto;
+  align-items: start;
+}
+
+/* ===========================
+   COLUMNA IZQUIERDA
+   =========================== */
+
+.col-left {
+  display: flex;
+  flex-direction: column;
+  gap: 55px;
+}
+
+/* Hero / Encabezado */
+
+.hero-content {
+  line-height: 1.1;
+  max-width: 900px;
+}
+
+.hero-content h1 {
+  margin-top: 10px;
+  font-size: 3.8rem;
+  margin-bottom: 10px;
+  letter-spacing: -2px;
+  text-align: center;
+}
+
+.hero-content h2 {
+  font-size: 3.2rem;
+  margin-bottom: 30px;
+  letter-spacing: -1px;
+  text-align: center;
+}
+
+/* Botones Registro */
+
+.hero-actions {
+  display: flex;
+  gap: 70px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.btn-main,
+.btn-secondary,
+.btn-small {
+  border: none;
+  outline: none;
+  cursor: pointer;
+  transition: all 0.35s ease;
+  font-family: inherit;
+  margin-top: 10px;
+}
+
+.btn-main {
+  padding: 16px 34px;
+  font-size: 20px; 
+  font-weight: bold;
+  border-radius: 20px;
+  -webkit-box-reflect: below 4px linear-gradient(transparent, rgba(46, 15, 83, 0.133));
+  background-color: #4f108f;
+  color: #fff;
+  box-shadow: 0 12px 30px rgba(169, 85, 247, 0.39);
+}
+
+.btn-main:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 40px rgba(168, 85, 247, 0.6);
+}
+
+.btn-secondary {
+    padding: 16px 34px; 
+    font-size: 20px; 
+    font-weight: bold;
+    color: rgb(255, 255, 255); 
+    background-color: #241538; 
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    position: relative;
+    /* Efecto Glass o espejo*/
+    box-shadow: 
+        10px 10px 20px rgba(0, 0, 0, 0.6), 
+        -5px -5px 15px rgba(255, 255, 255, 0.05),
+
+        inset 0px 5px 10px rgba(255, 255, 255, 0.116);
+}
+
+.btn-secondary:hover {
+  transform: translateY(-4px);
+  
+  box-shadow: 
+        5px 5px 10px rgba(0, 0, 0, 0.6), /* Reducimos la sombra para que parezca que baja */
+        -3px -3px 8px rgba(255, 255, 255, 0.05),
+        inset 0px 3px 5px rgba(255, 255, 255, 0.186);
+    background-color: rgb(121, 56, 181); 
+}
+
+.btn-pruebas {
+  display: flex;
+  padding-top: 80px;
+  gap: 40px;
+  flex-wrap: wrap;
+  justify-content: center;
+} 
+
+.btn1{
+  padding: 12px 24px;
+  font-size: 17px;
+  font-weight: 100;
+  border: none;
+  border-radius: 15px;
+  background: linear-gradient(90deg, #320984, #44027f);
+  color: white;
+}
+
+.btn-small {
+  margin-top: 18px;
+  padding: 12px 24px;
+  border-radius: 12px;
+  background: linear-gradient(90deg, #00d9ff, #6f00ff);
+  color: white;
+}
+
+
+/* ===========================
+   NUESTRO VALOR
+   =========================== */
+
+.our-value-container {
+  color: white;
+}
+
+.value-title {
+  color: #00d9ff;
+  font-size: 2rem;
+  margin-bottom: 2px;
+}
+
+.value-description {
+  color: #d1d1d1;
+  line-height: 1.6;
+  font-size: 1.1rem;
+  font-weight: bold;
+  margin-bottom: 25px;
+}
+
+.value-features {
+  display: flex;
+  gap: 50px;
+}
+
+.feature-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  color: #fff;
+  font-weight: 800;
+}
+
+
+.feature-item svg {
+  background: rgba(84, 22, 216, 0.1);
+  padding: 10px;
+  border-radius: 12px;
+  width: 60px;
+  height: 60px;
+}
+
+/* ===========================
+   ESTADÍSTICAS
+   =========================== */
+
+.stats-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.stat-item {
+  padding: 30px 20px;
+  border-radius: 24px;
+  text-align: center;
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  transition: all 0.3s ease;
+}
+
+.stat-item:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(0, 242, 255, 0.15);
+}
+
+.stat-item strong {
+  display: block;
+  font-size: 2.6rem;
+  margin-bottom: 10px;
+  background: linear-gradient(90deg, #00f2ff, #d946ef);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* ===========================
+   DIVISOR CENTRAL
+   ===========================*/
+
+/* Modifica tu landing-grid para añadir espacio para la línea */
+.landing-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 0.6px 0.7fr; 
+  gap: 40px; /* Ajusta el espacio alrededor de la línea */
+  max-width: 90%;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+/* El estilo de la línea con efecto neón */
+.divider {
+  width: 1px;
+  height: 100%;
+  /* Gradiente para que se desvanezca en los extremos */
+  background: linear-gradient(to bottom, transparent, #8a2be2, transparent);
+  /* Sombra para crear el efecto de brillo neón */
+  box-shadow: 0 0 10px #8a2be2;
+}
+
+
+/* ===========================
+   COLUMNA DERECHA
+   =========================== */
+
+.col-right {
+  position: sticky;
+}
+
+.col-right h3 {
+  color: #ffffff;
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+  text-align: center;
+} 
+
+.container-about {
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 24px;
+  width: 80%;
+  height: 100px;
+  text-align: center;
+  margin: 0 auto;
+}
+
+.cart-about strong{
+  display: block;
+  font-size: 1.5rem;
+  margin-top: 5px;
+  background: linear-gradient(90deg, #00f2ff, #d946ef);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.tags{
+  display: flex;
+  gap: 22px;
+  justify-content: center;
+  margin-top: 5px;
+  color: #d1d1d1;
+  font-size: 1.3rem;
+  font-weight: bold;
+}
+
+.hero-description {
+  padding: 35px;
+  font-size: 1.3rem;
+  font-weight: bold;
+  line-height: 1.7;
+  color: rgba(255, 255, 255, 0.85);
+  text-align: center;
+}
+
+/* Como funciona */
+
+.workflow {
+  padding: 30px 35px;
+  border-radius: 35px;
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  text-align: center;
+  box-shadow: 0 25px 80px rgba(0, 0, 0, 0.35);
+}
+
+.workflow h2 {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+}
+
+.workflow-subtitle {
+  font-size: 1.2rem;
+  color: #d1d1d1;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.workflow-steps {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  margin-bottom: 35px;
+}
+
+.step {
+  padding: 20px;
+  border-radius: 20px;
+  background: rgba(0, 242, 255, 0.06);
+  border: 1px solid rgba(0, 242, 255, 0.25);
+  color: #fff;
+  font-size: 1.05rem;
+  line-height: 1.6;
+  transition: all 0.3s ease;
+}
+
+.step:hover {
+  transform: scale(1.03);
+  border-color: #00f2ff;
+  box-shadow: 0 0 30px rgba(0, 242, 255, 0.18);
+}
+
+.arrow {
+  font-size: 2rem;
+  color: #00f2ff;
+  font-weight: bold;
+}
+
+/* ===========================
+   RESPONSIVE
+   =========================== */
+
+@media (max-width: 1100px) {
+  .landing-grid {
+    grid-template-columns: 1fr;
+    gap: 60px;
+  }
+
+  .col-right {
+    position: static;
+  }
+}
+
+@media (max-width: 768px) {
+  .landing-grid {
+    padding: 40px 6%;
+  }
+
+  .hero-content h1 {
+    font-size: 2.6rem;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+  }
+
+  .btn-main,
+  .btn-secondary {
+    width: 100%;
+  }
+
+  .stats-container {
+    grid-template-columns: 1fr;
+  }
+
+  .workflow h2 {
+    font-size: 2rem;
+  }
+}
